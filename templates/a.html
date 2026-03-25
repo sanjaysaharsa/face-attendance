@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: #f4f4f4;
+        }
+
+        .container {
+            margin-top: 100px;
+        }
+
+        h1 {
+            margin-bottom: 40px;
+        }
+
+        .btn {
+            display: block;
+            width: 250px;
+            margin: 15px auto;
+            padding: 12px;
+            font-size: 16px;
+            text-decoration: none;
+            color: white;
+            background-color: #007bff;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background-color: #0056b3;
+        }
+
+        .logout {
+            background-color: red;
+        }
+
+        .logout:hover {
+            background-color: darkred;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Dashboard</h1>
+
+    <!-- Registration -->
+    <a href="registration" class="btn">Register New Student</a>
+
+    <!-- Attendance -->
+    <a href="attendance" class="btn">Mark Attendance</a>
+
+    <!-- Logout -->
+    <a href="/logout" class="btn logout">Logout</a>
+</div>
+
+<script>
+function logout() {
+    localStorage.removeItem("username");
+}
+</script>
+
+</body>
+</html>
